@@ -1,0 +1,2 @@
+# DecimalSharp Wiki
+* [[API]]
