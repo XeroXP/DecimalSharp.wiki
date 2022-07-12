@@ -1,0 +1,42 @@
+# API
+
+For brevity, var, semicolons and ToString calls have been omitted in the examples below.
+
+* [CONSTRUCTOR](#constructor)
+* [Properties](#properties)
+  * [DP](#dp)
+  * [RM](#rm)
+  * [NE](#ne)
+  * [PE](#pe)
+  * [STRICT](#strict)
+* [INSTANCE](#instance)
+  * [Methods](#methods)
+    * [Abs](#abs)
+    * [Cmp](#cmp)
+    * [Div](#div)
+    * [Eq](#eq)
+    * [Gt](#gt)
+    * [Gte](#gte)
+    * [Lt](#lt)
+    * [Lte](#lte)
+    * [Minus](#minus)
+    * [Mod](#mod)
+    * [Neg](#neg)
+    * [Plus](#plus)
+    * [Pow](#pow)
+    * [Prec](#prec)
+    * [Round](#round)
+    * [Sqrt](#sqrt)
+    * [Times](#times)
+    * [ToExponential](#toexponential)
+    * [ToFixed](#tofixed)
+    * [ToJSON](#tojson)
+    * [ToNumber](#tonumber)
+    * [ToPrecision](#toprecision)
+    * [ToString](#tostring)
+    * [ValueOf](#valueof)
+  * [Instance Properties](#instance-properties)
+* [Errors](#errors)
+
+
+# CONSTRUCTOR
