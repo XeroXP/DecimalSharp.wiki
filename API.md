@@ -2173,7 +2173,7 @@ The return value will *almost always* be correctly rounded, i.e. rounded as if t
 
 For non-integer and larger exponents this method uses the formula
 
-  `x<sup>y</sup> = exp(y*ln(x))`
+  <code>x<sup>y</sup> = exp(y*ln(x))</code>
 
 As the mathematical return values of the `Exp` and `Ln` functions are both non-terminating (excluding arguments of `0` or `1`), the values of the BigDecimals returned by the functions as implemented by this library will necessarily be rounded approximations, which means that there can be no guarantee of correct rounding when they are combined in the above formula.
 
