@@ -55,7 +55,7 @@ For brevity, var, semicolons and ToString calls have been omitted in the example
 * [INSTANCE](#instance)
   * [Instance Methods](#instance-methods)
     * [AbsoluteValue (Abs)](#absolutevalue-abs)
-    * [Ceil](#ceil-0)
+    * [Ceil](#ceil-1)
     * [ClampedTo (Clamp)](#clampedto-clamp)
     * [ComparedTo (Cmp)](#comparedto-cmp)
     * [Cosine (Cos)](#cosine-cos)
@@ -64,7 +64,7 @@ For brevity, var, semicolons and ToString calls have been omitted in the example
     * [DividedBy (Div)](#dividedby-div)
     * [DividedToIntegerBy (DivToInt)](#dividedtointegerby-divtoint)
     * [Equals (Eq)](#equals-eq)
-    * [Floor](#floor-0)
+    * [Floor](#floor-1)
     * [GreaterThan (Gt)](#greaterthan-gt)
     * [GreaterThanOrEqualTo (Gte)](#greaterthanorequalto-gte)
     * [HyperbolicCosine (Cosh)](#hyperboliccosine-cosh)
@@ -92,7 +92,7 @@ For brevity, var, semicolons and ToString calls have been omitted in the example
     * [Negated (Neg)](#negated-neg)
     * [Plus (Add)](#plus-add)
     * [Precision (Sd)](#precision-sd)
-    * [Round](#round-0)
+    * [Round](#round-1)
     * [Sine (Sin)](#sine-sin)
     * [SquareRoot (Sqrt)](#squareroot-sqrt)
     * [Tangent (Tan)](#tangent-tan)
@@ -313,7 +313,7 @@ Ceil(x)
 //x : number|string|BigDecimal
 ```
 
-See [Ceil](#ceil-0).
+See [Ceil](#ceil-1).
 
 ```csharp
 bigDecimalFactory = new BigDecimalFactory(new BigDecimalConfig())
@@ -431,7 +431,7 @@ Floor(x)
 //x : number|string|BigDecimal
 ```
 
-See [Floor](#floor-0).
+See [Floor](#floor-1).
 
 ```csharp
 bigDecimalFactory = new BigDecimalFactory(new BigDecimalConfig())
@@ -645,7 +645,7 @@ Round(x)
 //x : number|string|BigDecimal
 ```
 
-See [Round](#round-0).
+See [Round](#round-1).
 
 ```csharp
 bigDecimalFactory = new BigDecimalFactory(new BigDecimalConfig())
